@@ -1,1 +1,1 @@
-- [Music](Components/Music)
+- [Music](Component-(Music))

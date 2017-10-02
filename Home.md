@@ -1,3 +1,3 @@
 Welcome to the ompu wiki!
 
-Please navigate using the sidebar ->
+Please use the sidebar to navigate ->

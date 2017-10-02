@@ -1,4 +1,3 @@
 Welcome to the ompu wiki!
 
-(Contents are coming soon)
-
+Please navigate using the sidebar ->
